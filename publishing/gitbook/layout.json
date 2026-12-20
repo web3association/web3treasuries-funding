@@ -1,0 +1,181 @@
+{
+  "fragments": {
+    "The funding process": "process",
+    "Funding approaches": "approaches",
+    "Carrying out and verifying work": "contributions",
+    "Voters, incentives and impact": "incentives",
+    "🔗 Related topics": "links"
+  },
+  "images": {
+    "owned-idea-with-distributed-decisions.png": {
+      "width": 150,
+      "left": true
+    },
+    "shared-idea-with-elected-leadership.png": {
+      "width": 150,
+      "left": true
+    },
+    "shared-idea-with-emergent-leadership.png": {
+      "width": 150,
+      "left": true
+    },
+    "owned-idea-with-fixed-leadership.png": {
+      "width": 150,
+      "left": true
+    },
+    "idea-costs-independent-process.png": {
+      "width": 150,
+      "left": true
+    },
+    "idea-costs-contributor-attached.png": {
+      "width": 225,
+      "left": true
+    },
+    "idea-costs-idea-attached.png": {
+      "width": 225,
+      "left": true
+    },
+    "impact-measurement-ideas.png": {
+      "width": 150,
+      "left": true
+    },
+    "impact-measurement-priorities.png": {
+      "width": 150,
+      "left": true
+    },
+    "impact-measurement-contributors.png": {
+      "width": 150,
+      "left": true
+    },
+    "idea-token-incentives-header.png": {
+      "width": 370,
+      "left": true
+    },
+    "idea-token-incentives.png": {
+      "width": 563,
+      "left": true
+    },
+    "contributor-network-incentives-header.png": {
+      "width": 375,
+      "left": true
+    },
+    "contributor-network-incentives.png": {
+      "width": 563,
+      "left": true
+    },
+    "observation-measurement.png": {
+      "width": 150,
+      "left": true,
+      "attachLabel": true
+    },
+    "manual-measurement.png": {
+      "width": 151,
+      "left": true,
+      "attachLabel": true
+    },
+    "automatic-measurement.png": {
+      "width": 151,
+      "left": true,
+      "attachLabel": true
+    },
+    "contribution-recording-approach-preference.png": {
+      "width": 563
+    },
+    "fully-combined-submission.png": {
+      "width": 340,
+      "left": true
+    },
+    "fully-combined-submission-list.jpg": {
+      "width": 563,
+      "left": true
+    },
+    "independent-submissions.png": {
+      "width": 340,
+      "left": true
+    },
+    "independent-submissions-list.jpg": {
+      "width": 563,
+      "left": true
+    },
+    "idea-contributor-combined-submission.png": {
+      "width": 340,
+      "left": true
+    },
+    "idea-contributor-combined-submission-list.jpg": {
+      "width": 563,
+      "left": true
+    },
+    "fully-combined-decision.png": {
+      "width": 260,
+      "left": true
+    },
+    "fully-combined-decision.jpg": {
+      "width": 563,
+      "left": true
+    },
+    "delegated-idea-selection.png": {
+      "width": 240,
+      "left": true
+    },
+    "delegated-idea-selection.jpg": {
+      "width": 563,
+      "left": true
+    },
+    "passive-idea-selection.png": {
+      "width": 260,
+      "left": true
+    },
+    "passive-idea-selection.jpg": {
+      "width": 563,
+      "left": true
+    },
+    "idea-contributor-combined-decision.png": {
+      "width": 260,
+      "left": true
+    },
+    "idea-contributor-combined-decision.jpg": {
+      "width": 563,
+      "left": true
+    },
+    "independent-decisions.png": {
+      "width": 260,
+      "left": true
+    },
+    "independent-decisions.jpg": {
+      "width": 563,
+      "left": true
+    },
+    "idea-time-incentives.png": {
+      "width": 225,
+      "left": true
+    },
+    "contributor-time-incentives.png": {
+      "width": 225,
+      "left": true
+    },
+    "priority-time-incentives.png": {
+      "width": 225,
+      "left": true
+    },
+    "priority-milestone-incentives.png": {
+      "width": 225,
+      "left": true
+    },
+    "idea-milestone-incentives.png": {
+      "width": 225,
+      "left": true
+    },
+    "individual-time-logs.png": {
+      "width": 150,
+      "left": true
+    },
+    "task-milestone-logs.png": {
+      "width": 150,
+      "left": true
+    },
+    "project-time-logs.png": {
+      "width": 150,
+      "left": true
+    }
+  }
+}
